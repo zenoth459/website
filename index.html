@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backwoods Barber</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Montserrat', sans-serif; }
+body { background:#111; color:#fff; line-height:1.6; }
+
+/* Navbar */
+nav { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; position:sticky; top:0; background:rgba(0,0,0,0.85); z-index:1000; }
+nav h1 { color:#d4af37; font-weight:700; font-size:28px; }
+nav a { margin-left:25px; color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+nav a:hover { color:#d4af37; }
+
+/* Hero */
+.hero { 
+    height:90vh; 
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1603786981636-cded2551484d') center/cover no-repeat;
+    display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#fff; 
+}
+.hero h1 { font-size:60px; margin-bottom:15px; font-weight:700; text-shadow: 2px 2px 6px #000; }
+.hero p { font-size:22px; margin-bottom:30px; text-shadow: 1px 1px 4px #000; }
+.btn { padding:15px 35px; background:#d4af37; color:#111; border:none; border-radius:5px; cursor:pointer; font-size:18px; font-weight:700; transition:0.3s; }
+.btn:hover { background:#b38f20; }
+
+/* Sections */
+.section { padding:80px 50px; text-align:center; }
+.section h2 { font-size:36px; margin-bottom:50px; color:#d4af37; }
+
+/* Services */
+.services { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:25px; }
+.card { background:#1c1c1c; border-left:4px solid #d4af37; padding:30px; border-radius:10px; box-shadow:0 8px 20px rgba(0,0,0,0.4); transition:0.3s; }
+.card:hover { transform:translateY(-10px); box-shadow:0 12px 30px rgba(0,0,0,0.5); }
+
+/* About */
+.about { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:40px; }
+.about img { width:350px; border-radius:10px; border:3px solid #d4af37; }
+.about p { max-width:600px; font-size:18px; text-align:left; }
+
+/* Contact & Hours */
+.contact p, .hours p { margin:10px 0; font-size:18px; }
+footer { text-align:center; padding:25px; background:#111; font-size:14px; color:#d4af37; }
+
+@media(max-width:768px){
+    .about { flex-direction:column; }
+    nav { flex-direction:column; gap:15px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Backwoods Barber</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Luxury Barber Experience</h1>
+  <p>Premium cuts, grooming & classic style in Bushnell, FL</p>
+  <button class="btn" onclick="window.location.href='#contact'">Book Now</button>
+</section>
+
+<section class="section" id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">Haircut</div>
+    <div class="card">Beard Trim</div>
+    <div class="card">Hot Towel Shave</div>
+    <div class="card">Kids Haircuts</div>
+    <div class="card">Skin Fade</div>
+  </div>
+</section>
+
+<section class="section about">
+  <img src="https://images.unsplash.com/photo-1596572325480-1b1e0e90a5a1" alt="Barber Image">
+  <p>
+    Backwoods Barber provides a premium grooming experience in a modern and sophisticated environment. 
+    Our team of expert barbers delivers precision cuts, stylish fades, and luxurious treatments that leave you looking your best.
+  </p>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>Contact & Location</h2>
+  <p>📍 2245 W C 48, Bushnell, FL, United States</p>
+  <p>📞 +1 727-368-1712</p>
+  <p>📧 Backwoodsbarber01@gmail.com</p>
+</section>
+
+<section class="section hours">
+  <h2>Opening Hours</h2>
+  <p>Monday: CLOSED</p>
+  <p>Tuesday: 9:00 AM - 5:00 PM</p>
+  <p>Wednesday: 9:00 AM - 5:00 PM</p>
+  <p>Thursday: 9:00 AM - 5:00 PM</p>
+  <p>Friday: 9:00 AM - 5:00 PM</p>
+  <p>Saturday: 9:00 AM - 2:00 PM</p>
+  <p>Sunday: CLOSED</p>
+</section>
+
+<footer>
+© 2026 Backwoods Barber | All Rights Reserved
+</footer>
+
+</body>
+</html>
